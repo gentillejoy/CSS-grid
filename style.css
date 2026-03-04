@@ -9,7 +9,7 @@ body {
     background-color: #976b6b;
 }
 
-/* Main Grid Container */
+/* Commit 4: Add grid-template-columns */
 .container {
     display: grid;
     grid-template-columns: 1fr;
