@@ -10,7 +10,7 @@ body {
     background-color: #976b6b;
 }
 
-/* Commit 4: Add grid-template-columns */
+/* Add grid-template-columns */
 .container {
     display: grid;
     grid-template-columns: 1fr;
